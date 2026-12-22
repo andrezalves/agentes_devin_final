@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como instalar o Kit de Criação no Devin</title>
+<style>
+  :root { --tinta:#1b2a26; --suave:#54655f; --verde:#1f5c4d; --fundo:#eef3f0; --linha:#cfdad5; --papel:#fff; --aviso:#fff6dc; --aviso-borda:#dcb650; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fundo); color:var(--tinta); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 72px; }
+  h1 { font-size:clamp(1.9rem,5vw,2.6rem); line-height:1.15; margin:0 0 12px; letter-spacing:-.02em; text-wrap:balance; }
+  h2 { font-size:1.35rem; margin:44px 0 14px; line-height:1.3; }
+  h3 { font-size:1.08rem; margin:0 0 6px; line-height:1.4; }
+  p { margin:0 0 10px; }
+  .abre { font-size:1.12rem; color:var(--suave); margin-bottom:28px; }
+  ol.passos { list-style:none; margin:0; padding:0; background:var(--papel); border:1px solid var(--linha); border-radius:12px; }
+  ol.passos > li { padding:22px 22px 18px; display:grid; grid-template-columns:32px 1fr; gap:14px; }
+  ol.passos > li + li { border-top:1px solid var(--linha); }
+  ol.passos input { width:22px; height:22px; margin:2px 0 0; accent-color:var(--verde); cursor:pointer; }
+  ol.passos li > div > :last-child { margin-bottom:4px; }
+  .feito h3 { color:var(--suave); text-decoration:line-through; }
+  .caminho { display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; margin:8px 0 12px; font-weight:600; }
+  .caminho span { background:var(--fundo); border:1px solid var(--linha); border-radius:6px; padding:3px 10px; }
+  .caminho i { font-style:normal; color:var(--suave); }
+  .frase { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:8px 0 12px; }
+  .frase code { flex:1 1 220px; }
+  code { font:600 1rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; background:var(--fundo); border:1px solid var(--linha); border-radius:6px; padding:8px 12px; overflow-wrap:anywhere; }
+  p code, td code, li li code, .bloco code, h3 code { padding:1px 6px; font-size:.92em; line-height:1.4; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  button { font-family:inherit; font-size:1rem; font-weight:600; line-height:1; background:var(--verde); color:#fff; border:0; border-radius:6px; padding:13px 18px; cursor:pointer; }
+  button:hover { background:#17473b; }
+  button:focus-visible, input:focus-visible { outline:3px solid #8bbfae; outline-offset:2px; }
+  .nota { background:var(--aviso); border:1px solid var(--aviso-borda); border-radius:8px; padding:12px 14px; }
+  .bloco { background:var(--papel); border:1px solid var(--linha); border-radius:12px; padding:20px 22px; }
+  .bloco ol { margin:0; padding-left:22px; } .bloco li + li { margin-top:6px; }
+  .tabela { overflow-x:auto; background:var(--papel); border:1px solid var(--linha); border-radius:12px; }
+  table { width:100%; border-collapse:collapse; }
+  th,td { text-align:left; vertical-align:top; padding:12px 16px; } th { font-size:.95rem; color:var(--suave); }
+  tr + tr td, tbody tr td { border-top:1px solid var(--linha); }
+  td:first-child { font-weight:600; width:38%; }
+  @media (max-width:520px) { ol.passos > li { padding:18px 16px; gap:10px; } th,td { padding:10px 12px; } }
+  @media print { body { background:#fff; font-size:12pt; } main { padding:0; } button { display:none; } ol.passos > li { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Instale o Kit de Criação no Devin</h1>
+  <p class="abre">Depois de instalar, basta escrever “Quero criar um agente”, e o Devin conduz você até o fim. Não precisa saber SQL nem ter acesso ao Git.</p>
+
+  <ol class="passos">
+    <li><input type="checkbox" aria-label="Passo 1 feito"><div>
+      <h3>1. Baixe o arquivo <code>kit-criacao.zip</code></h3>
+      <p><strong>Não descompacte.</strong> O Devin precisa do arquivo <code>.zip</code>, do jeito que está.</p>
+      <p>No Mac, o Safari pode abrir o arquivo sozinho e deixar só uma pasta. Se acontecer, baixe pelo Chrome.</p>
+    </div></li>
+    <li><input type="checkbox" aria-label="Passo 2 feito"><div>
+      <h3>2. Abra a tela de plugins</h3>
+      <p>Entre no Devin pelo navegador e siga este caminho:</p>
+      <div class="caminho"><span>Customize</span><i>→</i><span>Plugins</span><i>→</i><span>Add plugin</span><i>→</i><span>Upload .zip</span></div>
+    </div></li>
+    <li><input type="checkbox" aria-label="Passo 3 feito"><div>
+      <h3>3. Escolha para quem instalar</h3>
+      <p>Selecione <strong>só para você</strong> (<em>Myself</em> ou <em>Personal</em>) e envie o <code>kit-criacao.zip</code>.</p>
+      <p>Teste antes de instalar para o time.</p>
+    </div></li>
+    <li><input type="checkbox" aria-label="Passo 4 feito"><div>
+      <h3>4. Confira se instalou</h3>
+      <p>Espere o Devin terminar de ler o arquivo. O <strong>Kit de Criação de Agentes</strong> deve aparecer na lista, com as skills <code>criar-agente</code>, <code>avaliar-agente</code> e <code>revisar-consulta</code>.</p>
+    </div></li>
+    <li><input type="checkbox" aria-label="Passo 5 feito"><div>
+      <h3>5. Abra uma sessão nova e escreva</h3>
+      <div class="frase"><code id="frase">Quero criar um agente</code><button type="button" id="copiar">Copiar</button></div>
+      <p>Precisa ser uma sessão <strong>nova</strong>: as que já estavam abertas não enxergam o kit.</p>
+      <p>Se o Devin não começar a entrevista, digite <code>/kit-criacao:criar-agente</code>.</p>
+    </div></li>
+  </ol>
+
+  <h2>O que acontece depois</h2>
+  <div class="bloco"><ol>
+    <li>O Devin faz perguntas simples, uma por vez. “Não sei” é uma resposta válida.</li>
+    <li>Ele encontra os dados e mostra o que entendeu em português, para você confirmar.</li>
+    <li>Você lê o plano e aprova. Só então ele monta o agente.</li>
+    <li>Você recebe um novo <code>.zip</code>, com o <strong>seu</strong> agente, e instala seguindo estes mesmos passos.</li>
+  </ol></div>
+  <p class="nota" style="margin-top:14px"><strong>Não informe dados pessoais</strong>, como nome de cliente, CPF, telefone ou e-mail. Também não escreva senhas na conversa.</p>
+
+  <h2>Se algo der errado</h2>
+  <div class="tabela"><table>
+    <thead><tr><th>O que apareceu</th><th>O que fazer</th></tr></thead>
+    <tbody>
+      <tr><td>Não vejo “Customize” ou “Upload .zip”</td><td>Peça ao administrador do Devin para liberar plugins para você.</td></tr>
+      <tr><td>“No plugin manifest found”</td><td>O arquivo foi descompactado e compactado de novo. Baixe o original e envie sem abrir.</td></tr>
+      <tr><td>O kit aparece, mas o Devin não faz a entrevista</td><td>Abra uma sessão nova e digite <code>/kit-criacao:criar-agente</code>.</td></tr>
+      <tr><td>O Devin pede para instalar uma conexão</td><td>Siga o passo a passo que ele mostrar. Depois, abra uma sessão nova, anexe o arquivo <code>andamento.md</code> que ele entregou e escreva “continuar meu agente”.</td></tr>
+      <tr><td>Falta acesso a uma tabela</td><td>O Devin escreve o pedido pronto. Envie ao time de dados.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Para quem vai liberar ao time</h2>
+  <div class="bloco"><ol>
+    <li>Nos detalhes do kit instalado, abra <code>skills/criar-agente/references/valores_padrao.md</code> e preencha conta da AWS, região, Workgroup, Atlas e contatos. Não coloque senhas. Se a tela não deixar editar esse arquivo, preencha antes de gerar o <code>.zip</code>.</li>
+    <li>Crie um agente de teste do começo ao fim.</li>
+    <li>Instale para o time, escolhendo o escopo do <strong>Workspace</strong> (também chamado de <em>Organization</em>). É preciso ter a permissão <em>Manage plugins</em>.</li>
+    <li>O preenchimento feito na instalação pessoal não passa para a do time: preencha também nela.</li>
+  </ol></div>
+</main>
+<script>
+  document.querySelectorAll('.passos input').forEach(function (c) {
+    c.addEventListener('change', function () { c.closest('li').classList.toggle('feito', c.checked); });
+  });
+  document.getElementById('copiar').addEventListener('click', function () {
+    var b = this, alvo = document.getElementById('frase');
+    function ok() { b.textContent = 'Copiado'; setTimeout(function () { b.textContent = 'Copiar'; }, 1800); }
+    function manual() {
+      var r = document.createRange(); r.selectNodeContents(alvo);
+      var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      if (document.execCommand('copy')) { ok(); }
+    }
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(alvo.textContent).then(ok, manual); } else { manual(); }
+  });
+</script>
+</body>
+</html>
